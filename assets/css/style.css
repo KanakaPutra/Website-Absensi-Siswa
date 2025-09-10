@@ -1,0 +1,26 @@
+    body {
+      background-color: #f9fafb;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .navbar {
+      background: linear-gradient(90deg, #1e3c72, #2a5298);
+    }
+    .navbar-brand {
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .card {
+      border: none;
+      border-radius: 0.75rem;
+    }
+    .btn-primary {
+      background-color: #1e3c72;
+      border: none;
+    }
+    .btn-primary:hover {
+      background-color: #16325c;
+    }
+    .dropdown-menu .active {
+      background-color: #e9ecef;
+      font-weight: 600;
+    }
